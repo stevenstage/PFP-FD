@@ -1,0 +1,12 @@
+torch>=2.4
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+npTDMS            # only for the .tdms pre-training corpus; the CSV path needs none
+
+# optional, lazily imported -- absent installs degrade gracefully:
+# tensorboardX  seaborn  sktime  reformer_pytorch
+# required only by unused upstream layers (MultiWavelet / ETSformer):
+# sympy  einops

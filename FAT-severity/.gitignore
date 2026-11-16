@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+.idea/
+
+# checkpoints / caches / results -- keep these out of git
+*.pth
+*.pt
+*.ckpt
+experiments_*_logs/
+results/
+*_cache/
+outputs/
+
+# run artifacts
+*.log
+*.npy
+nohup.out
+
+# but ship the pre-trained encoder
+!checkpoints/fat_tdms_pretrained.pth
+data/
