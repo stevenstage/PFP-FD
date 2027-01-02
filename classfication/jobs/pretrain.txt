@@ -1,0 +1,1 @@
+--training_mode pre_train --run_description step2 --exp_name negfix --kb_mode free --kb_scale_inv 1 --seed 2025 --pretrain_epoch 20 --pretrain_lr 1e-4 --negsel channel

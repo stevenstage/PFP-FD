@@ -1,0 +1,426 @@
+--model minirocket --motor Motor_1_370W_IM --n_train 480 --seed 2025 --channels all
+--model minirocket --motor Motor_1_370W_IM --n_train 480 --seed 1 --channels all
+--model minirocket --motor Motor_1_370W_IM --n_train 480 --seed 2 --channels all
+--model minirocket --motor Motor_2_370W_PMSM --n_train 480 --seed 2025 --channels all
+--model minirocket --motor Motor_2_370W_PMSM --n_train 480 --seed 1 --channels all
+--model minirocket --motor Motor_2_370W_PMSM --n_train 480 --seed 2 --channels all
+--model minirocket --motor Motor_3_7500W_PMSM --n_train 480 --seed 2025 --channels all
+--model minirocket --motor Motor_3_7500W_PMSM --n_train 480 --seed 1 --channels all
+--model minirocket --motor Motor_3_7500W_PMSM --n_train 480 --seed 2 --channels all
+--model minirocket --motor Motor_4_2200W_PMSM --n_train 480 --seed 2025 --channels all
+--model minirocket --motor Motor_4_2200W_PMSM --n_train 480 --seed 1 --channels all
+--model minirocket --motor Motor_4_2200W_PMSM --n_train 480 --seed 2 --channels all
+--model minirocket --motor Motor_5_2200W_PMSM --n_train 480 --seed 2025 --channels all
+--model minirocket --motor Motor_5_2200W_PMSM --n_train 480 --seed 1 --channels all
+--model minirocket --motor Motor_5_2200W_PMSM --n_train 480 --seed 2 --channels all
+--model minirocket --motor Motor_6_2200W_PMSM --n_train 480 --seed 2025 --channels all
+--model minirocket --motor Motor_6_2200W_PMSM --n_train 480 --seed 1 --channels all
+--model minirocket --motor Motor_6_2200W_PMSM --n_train 480 --seed 2 --channels all
+--model minirocket --motor Motor_7_7500W_IM --n_train 480 --seed 2025 --channels all
+--model minirocket --motor Motor_7_7500W_IM --n_train 480 --seed 1 --channels all
+--model minirocket --motor Motor_7_7500W_IM --n_train 480 --seed 2 --channels all
+--model tsperceiver --motor Motor_1_370W_IM --n_train 480 --seed 2025 --channels all
+--model tsperceiver --motor Motor_1_370W_IM --n_train 480 --seed 1 --channels all
+--model tsperceiver --motor Motor_1_370W_IM --n_train 480 --seed 2 --channels all
+--model tsperceiver --motor Motor_2_370W_PMSM --n_train 480 --seed 2025 --channels all
+--model tsperceiver --motor Motor_2_370W_PMSM --n_train 480 --seed 1 --channels all
+--model tsperceiver --motor Motor_2_370W_PMSM --n_train 480 --seed 2 --channels all
+--model tsperceiver --motor Motor_3_7500W_PMSM --n_train 480 --seed 2025 --channels all
+--model tsperceiver --motor Motor_3_7500W_PMSM --n_train 480 --seed 1 --channels all
+--model tsperceiver --motor Motor_3_7500W_PMSM --n_train 480 --seed 2 --channels all
+--model tsperceiver --motor Motor_4_2200W_PMSM --n_train 480 --seed 2025 --channels all
+--model tsperceiver --motor Motor_4_2200W_PMSM --n_train 480 --seed 1 --channels all
+--model tsperceiver --motor Motor_4_2200W_PMSM --n_train 480 --seed 2 --channels all
+--model tsperceiver --motor Motor_5_2200W_PMSM --n_train 480 --seed 2025 --channels all
+--model tsperceiver --motor Motor_5_2200W_PMSM --n_train 480 --seed 1 --channels all
+--model tsperceiver --motor Motor_5_2200W_PMSM --n_train 480 --seed 2 --channels all
+--model tsperceiver --motor Motor_6_2200W_PMSM --n_train 480 --seed 2025 --channels all
+--model tsperceiver --motor Motor_6_2200W_PMSM --n_train 480 --seed 1 --channels all
+--model tsperceiver --motor Motor_6_2200W_PMSM --n_train 480 --seed 2 --channels all
+--model tsperceiver --motor Motor_7_7500W_IM --n_train 480 --seed 2025 --channels all
+--model tsperceiver --motor Motor_7_7500W_IM --n_train 480 --seed 1 --channels all
+--model tsperceiver --motor Motor_7_7500W_IM --n_train 480 --seed 2 --channels all
+--model xcm --motor Motor_1_370W_IM --n_train 480 --seed 2025 --channels all
+--model xcm --motor Motor_1_370W_IM --n_train 480 --seed 1 --channels all
+--model xcm --motor Motor_1_370W_IM --n_train 480 --seed 2 --channels all
+--model xcm --motor Motor_2_370W_PMSM --n_train 480 --seed 2025 --channels all
+--model xcm --motor Motor_2_370W_PMSM --n_train 480 --seed 1 --channels all
+--model xcm --motor Motor_2_370W_PMSM --n_train 480 --seed 2 --channels all
+--model xcm --motor Motor_3_7500W_PMSM --n_train 480 --seed 2025 --channels all
+--model xcm --motor Motor_3_7500W_PMSM --n_train 480 --seed 1 --channels all
+--model xcm --motor Motor_3_7500W_PMSM --n_train 480 --seed 2 --channels all
+--model xcm --motor Motor_4_2200W_PMSM --n_train 480 --seed 2025 --channels all
+--model xcm --motor Motor_4_2200W_PMSM --n_train 480 --seed 1 --channels all
+--model xcm --motor Motor_4_2200W_PMSM --n_train 480 --seed 2 --channels all
+--model xcm --motor Motor_5_2200W_PMSM --n_train 480 --seed 2025 --channels all
+--model xcm --motor Motor_5_2200W_PMSM --n_train 480 --seed 1 --channels all
+--model xcm --motor Motor_5_2200W_PMSM --n_train 480 --seed 2 --channels all
+--model xcm --motor Motor_6_2200W_PMSM --n_train 480 --seed 2025 --channels all
+--model xcm --motor Motor_6_2200W_PMSM --n_train 480 --seed 1 --channels all
+--model xcm --motor Motor_6_2200W_PMSM --n_train 480 --seed 2 --channels all
+--model xcm --motor Motor_7_7500W_IM --n_train 480 --seed 2025 --channels all
+--model xcm --motor Motor_7_7500W_IM --n_train 480 --seed 1 --channels all
+--model xcm --motor Motor_7_7500W_IM --n_train 480 --seed 2 --channels all
+--model tssequencer --motor Motor_1_370W_IM --n_train 480 --seed 2025 --channels all
+--model tssequencer --motor Motor_1_370W_IM --n_train 480 --seed 1 --channels all
+--model tssequencer --motor Motor_1_370W_IM --n_train 480 --seed 2 --channels all
+--model tssequencer --motor Motor_2_370W_PMSM --n_train 480 --seed 2025 --channels all
+--model tssequencer --motor Motor_2_370W_PMSM --n_train 480 --seed 1 --channels all
+--model tssequencer --motor Motor_2_370W_PMSM --n_train 480 --seed 2 --channels all
+--model tssequencer --motor Motor_3_7500W_PMSM --n_train 480 --seed 2025 --channels all
+--model tssequencer --motor Motor_3_7500W_PMSM --n_train 480 --seed 1 --channels all
+--model tssequencer --motor Motor_3_7500W_PMSM --n_train 480 --seed 2 --channels all
+--model tssequencer --motor Motor_4_2200W_PMSM --n_train 480 --seed 2025 --channels all
+--model tssequencer --motor Motor_4_2200W_PMSM --n_train 480 --seed 1 --channels all
+--model tssequencer --motor Motor_4_2200W_PMSM --n_train 480 --seed 2 --channels all
+--model tssequencer --motor Motor_5_2200W_PMSM --n_train 480 --seed 2025 --channels all
+--model tssequencer --motor Motor_5_2200W_PMSM --n_train 480 --seed 1 --channels all
+--model tssequencer --motor Motor_5_2200W_PMSM --n_train 480 --seed 2 --channels all
+--model tssequencer --motor Motor_6_2200W_PMSM --n_train 480 --seed 2025 --channels all
+--model tssequencer --motor Motor_6_2200W_PMSM --n_train 480 --seed 1 --channels all
+--model tssequencer --motor Motor_6_2200W_PMSM --n_train 480 --seed 2 --channels all
+--model tssequencer --motor Motor_7_7500W_IM --n_train 480 --seed 2025 --channels all
+--model tssequencer --motor Motor_7_7500W_IM --n_train 480 --seed 1 --channels all
+--model tssequencer --motor Motor_7_7500W_IM --n_train 480 --seed 2 --channels all
+--model minirocket --motor Motor_1_370W_IM --n_train 120 --seed 2025 --channels all
+--model minirocket --motor Motor_1_370W_IM --n_train 120 --seed 1 --channels all
+--model minirocket --motor Motor_1_370W_IM --n_train 120 --seed 2 --channels all
+--model minirocket --motor Motor_2_370W_PMSM --n_train 120 --seed 2025 --channels all
+--model minirocket --motor Motor_2_370W_PMSM --n_train 120 --seed 1 --channels all
+--model minirocket --motor Motor_2_370W_PMSM --n_train 120 --seed 2 --channels all
+--model minirocket --motor Motor_3_7500W_PMSM --n_train 120 --seed 2025 --channels all
+--model minirocket --motor Motor_3_7500W_PMSM --n_train 120 --seed 1 --channels all
+--model minirocket --motor Motor_3_7500W_PMSM --n_train 120 --seed 2 --channels all
+--model minirocket --motor Motor_4_2200W_PMSM --n_train 120 --seed 2025 --channels all
+--model minirocket --motor Motor_4_2200W_PMSM --n_train 120 --seed 1 --channels all
+--model minirocket --motor Motor_4_2200W_PMSM --n_train 120 --seed 2 --channels all
+--model minirocket --motor Motor_5_2200W_PMSM --n_train 120 --seed 2025 --channels all
+--model minirocket --motor Motor_5_2200W_PMSM --n_train 120 --seed 1 --channels all
+--model minirocket --motor Motor_5_2200W_PMSM --n_train 120 --seed 2 --channels all
+--model minirocket --motor Motor_6_2200W_PMSM --n_train 120 --seed 2025 --channels all
+--model minirocket --motor Motor_6_2200W_PMSM --n_train 120 --seed 1 --channels all
+--model minirocket --motor Motor_6_2200W_PMSM --n_train 120 --seed 2 --channels all
+--model minirocket --motor Motor_7_7500W_IM --n_train 120 --seed 2025 --channels all
+--model minirocket --motor Motor_7_7500W_IM --n_train 120 --seed 1 --channels all
+--model minirocket --motor Motor_7_7500W_IM --n_train 120 --seed 2 --channels all
+--model tsperceiver --motor Motor_1_370W_IM --n_train 120 --seed 2025 --channels all
+--model tsperceiver --motor Motor_1_370W_IM --n_train 120 --seed 1 --channels all
+--model tsperceiver --motor Motor_1_370W_IM --n_train 120 --seed 2 --channels all
+--model tsperceiver --motor Motor_2_370W_PMSM --n_train 120 --seed 2025 --channels all
+--model tsperceiver --motor Motor_2_370W_PMSM --n_train 120 --seed 1 --channels all
+--model tsperceiver --motor Motor_2_370W_PMSM --n_train 120 --seed 2 --channels all
+--model tsperceiver --motor Motor_3_7500W_PMSM --n_train 120 --seed 2025 --channels all
+--model tsperceiver --motor Motor_3_7500W_PMSM --n_train 120 --seed 1 --channels all
+--model tsperceiver --motor Motor_3_7500W_PMSM --n_train 120 --seed 2 --channels all
+--model tsperceiver --motor Motor_4_2200W_PMSM --n_train 120 --seed 2025 --channels all
+--model tsperceiver --motor Motor_4_2200W_PMSM --n_train 120 --seed 1 --channels all
+--model tsperceiver --motor Motor_4_2200W_PMSM --n_train 120 --seed 2 --channels all
+--model tsperceiver --motor Motor_5_2200W_PMSM --n_train 120 --seed 2025 --channels all
+--model tsperceiver --motor Motor_5_2200W_PMSM --n_train 120 --seed 1 --channels all
+--model tsperceiver --motor Motor_5_2200W_PMSM --n_train 120 --seed 2 --channels all
+--model tsperceiver --motor Motor_6_2200W_PMSM --n_train 120 --seed 2025 --channels all
+--model tsperceiver --motor Motor_6_2200W_PMSM --n_train 120 --seed 1 --channels all
+--model tsperceiver --motor Motor_6_2200W_PMSM --n_train 120 --seed 2 --channels all
+--model tsperceiver --motor Motor_7_7500W_IM --n_train 120 --seed 2025 --channels all
+--model tsperceiver --motor Motor_7_7500W_IM --n_train 120 --seed 1 --channels all
+--model tsperceiver --motor Motor_7_7500W_IM --n_train 120 --seed 2 --channels all
+--model xcm --motor Motor_1_370W_IM --n_train 120 --seed 2025 --channels all
+--model xcm --motor Motor_1_370W_IM --n_train 120 --seed 1 --channels all
+--model xcm --motor Motor_1_370W_IM --n_train 120 --seed 2 --channels all
+--model xcm --motor Motor_2_370W_PMSM --n_train 120 --seed 2025 --channels all
+--model xcm --motor Motor_2_370W_PMSM --n_train 120 --seed 1 --channels all
+--model xcm --motor Motor_2_370W_PMSM --n_train 120 --seed 2 --channels all
+--model xcm --motor Motor_3_7500W_PMSM --n_train 120 --seed 2025 --channels all
+--model xcm --motor Motor_3_7500W_PMSM --n_train 120 --seed 1 --channels all
+--model xcm --motor Motor_3_7500W_PMSM --n_train 120 --seed 2 --channels all
+--model xcm --motor Motor_4_2200W_PMSM --n_train 120 --seed 2025 --channels all
+--model xcm --motor Motor_4_2200W_PMSM --n_train 120 --seed 1 --channels all
+--model xcm --motor Motor_4_2200W_PMSM --n_train 120 --seed 2 --channels all
+--model xcm --motor Motor_5_2200W_PMSM --n_train 120 --seed 2025 --channels all
+--model xcm --motor Motor_5_2200W_PMSM --n_train 120 --seed 1 --channels all
+--model xcm --motor Motor_5_2200W_PMSM --n_train 120 --seed 2 --channels all
+--model xcm --motor Motor_6_2200W_PMSM --n_train 120 --seed 2025 --channels all
+--model xcm --motor Motor_6_2200W_PMSM --n_train 120 --seed 1 --channels all
+--model xcm --motor Motor_6_2200W_PMSM --n_train 120 --seed 2 --channels all
+--model xcm --motor Motor_7_7500W_IM --n_train 120 --seed 2025 --channels all
+--model xcm --motor Motor_7_7500W_IM --n_train 120 --seed 1 --channels all
+--model xcm --motor Motor_7_7500W_IM --n_train 120 --seed 2 --channels all
+--model tssequencer --motor Motor_1_370W_IM --n_train 120 --seed 2025 --channels all
+--model tssequencer --motor Motor_1_370W_IM --n_train 120 --seed 1 --channels all
+--model tssequencer --motor Motor_1_370W_IM --n_train 120 --seed 2 --channels all
+--model tssequencer --motor Motor_2_370W_PMSM --n_train 120 --seed 2025 --channels all
+--model tssequencer --motor Motor_2_370W_PMSM --n_train 120 --seed 1 --channels all
+--model tssequencer --motor Motor_2_370W_PMSM --n_train 120 --seed 2 --channels all
+--model tssequencer --motor Motor_3_7500W_PMSM --n_train 120 --seed 2025 --channels all
+--model tssequencer --motor Motor_3_7500W_PMSM --n_train 120 --seed 1 --channels all
+--model tssequencer --motor Motor_3_7500W_PMSM --n_train 120 --seed 2 --channels all
+--model tssequencer --motor Motor_4_2200W_PMSM --n_train 120 --seed 2025 --channels all
+--model tssequencer --motor Motor_4_2200W_PMSM --n_train 120 --seed 1 --channels all
+--model tssequencer --motor Motor_4_2200W_PMSM --n_train 120 --seed 2 --channels all
+--model tssequencer --motor Motor_5_2200W_PMSM --n_train 120 --seed 2025 --channels all
+--model tssequencer --motor Motor_5_2200W_PMSM --n_train 120 --seed 1 --channels all
+--model tssequencer --motor Motor_5_2200W_PMSM --n_train 120 --seed 2 --channels all
+--model tssequencer --motor Motor_6_2200W_PMSM --n_train 120 --seed 2025 --channels all
+--model tssequencer --motor Motor_6_2200W_PMSM --n_train 120 --seed 1 --channels all
+--model tssequencer --motor Motor_6_2200W_PMSM --n_train 120 --seed 2 --channels all
+--model tssequencer --motor Motor_7_7500W_IM --n_train 120 --seed 2025 --channels all
+--model tssequencer --motor Motor_7_7500W_IM --n_train 120 --seed 1 --channels all
+--model tssequencer --motor Motor_7_7500W_IM --n_train 120 --seed 2 --channels all
+--model minirocket --motor Motor_1_370W_IM --n_train 240 --seed 2025 --channels all
+--model minirocket --motor Motor_1_370W_IM --n_train 240 --seed 1 --channels all
+--model minirocket --motor Motor_1_370W_IM --n_train 240 --seed 2 --channels all
+--model minirocket --motor Motor_2_370W_PMSM --n_train 240 --seed 2025 --channels all
+--model minirocket --motor Motor_2_370W_PMSM --n_train 240 --seed 1 --channels all
+--model minirocket --motor Motor_2_370W_PMSM --n_train 240 --seed 2 --channels all
+--model minirocket --motor Motor_3_7500W_PMSM --n_train 240 --seed 2025 --channels all
+--model minirocket --motor Motor_3_7500W_PMSM --n_train 240 --seed 1 --channels all
+--model minirocket --motor Motor_3_7500W_PMSM --n_train 240 --seed 2 --channels all
+--model minirocket --motor Motor_4_2200W_PMSM --n_train 240 --seed 2025 --channels all
+--model minirocket --motor Motor_4_2200W_PMSM --n_train 240 --seed 1 --channels all
+--model minirocket --motor Motor_4_2200W_PMSM --n_train 240 --seed 2 --channels all
+--model minirocket --motor Motor_5_2200W_PMSM --n_train 240 --seed 2025 --channels all
+--model minirocket --motor Motor_5_2200W_PMSM --n_train 240 --seed 1 --channels all
+--model minirocket --motor Motor_5_2200W_PMSM --n_train 240 --seed 2 --channels all
+--model minirocket --motor Motor_6_2200W_PMSM --n_train 240 --seed 2025 --channels all
+--model minirocket --motor Motor_6_2200W_PMSM --n_train 240 --seed 1 --channels all
+--model minirocket --motor Motor_6_2200W_PMSM --n_train 240 --seed 2 --channels all
+--model minirocket --motor Motor_7_7500W_IM --n_train 240 --seed 2025 --channels all
+--model minirocket --motor Motor_7_7500W_IM --n_train 240 --seed 1 --channels all
+--model minirocket --motor Motor_7_7500W_IM --n_train 240 --seed 2 --channels all
+--model tsperceiver --motor Motor_1_370W_IM --n_train 240 --seed 2025 --channels all
+--model tsperceiver --motor Motor_1_370W_IM --n_train 240 --seed 1 --channels all
+--model tsperceiver --motor Motor_1_370W_IM --n_train 240 --seed 2 --channels all
+--model tsperceiver --motor Motor_2_370W_PMSM --n_train 240 --seed 2025 --channels all
+--model tsperceiver --motor Motor_2_370W_PMSM --n_train 240 --seed 1 --channels all
+--model tsperceiver --motor Motor_2_370W_PMSM --n_train 240 --seed 2 --channels all
+--model tsperceiver --motor Motor_3_7500W_PMSM --n_train 240 --seed 2025 --channels all
+--model tsperceiver --motor Motor_3_7500W_PMSM --n_train 240 --seed 1 --channels all
+--model tsperceiver --motor Motor_3_7500W_PMSM --n_train 240 --seed 2 --channels all
+--model tsperceiver --motor Motor_4_2200W_PMSM --n_train 240 --seed 2025 --channels all
+--model tsperceiver --motor Motor_4_2200W_PMSM --n_train 240 --seed 1 --channels all
+--model tsperceiver --motor Motor_4_2200W_PMSM --n_train 240 --seed 2 --channels all
+--model tsperceiver --motor Motor_5_2200W_PMSM --n_train 240 --seed 2025 --channels all
+--model tsperceiver --motor Motor_5_2200W_PMSM --n_train 240 --seed 1 --channels all
+--model tsperceiver --motor Motor_5_2200W_PMSM --n_train 240 --seed 2 --channels all
+--model tsperceiver --motor Motor_6_2200W_PMSM --n_train 240 --seed 2025 --channels all
+--model tsperceiver --motor Motor_6_2200W_PMSM --n_train 240 --seed 1 --channels all
+--model tsperceiver --motor Motor_6_2200W_PMSM --n_train 240 --seed 2 --channels all
+--model tsperceiver --motor Motor_7_7500W_IM --n_train 240 --seed 2025 --channels all
+--model tsperceiver --motor Motor_7_7500W_IM --n_train 240 --seed 1 --channels all
+--model tsperceiver --motor Motor_7_7500W_IM --n_train 240 --seed 2 --channels all
+--model xcm --motor Motor_1_370W_IM --n_train 240 --seed 2025 --channels all
+--model xcm --motor Motor_1_370W_IM --n_train 240 --seed 1 --channels all
+--model xcm --motor Motor_1_370W_IM --n_train 240 --seed 2 --channels all
+--model xcm --motor Motor_2_370W_PMSM --n_train 240 --seed 2025 --channels all
+--model xcm --motor Motor_2_370W_PMSM --n_train 240 --seed 1 --channels all
+--model xcm --motor Motor_2_370W_PMSM --n_train 240 --seed 2 --channels all
+--model xcm --motor Motor_3_7500W_PMSM --n_train 240 --seed 2025 --channels all
+--model xcm --motor Motor_3_7500W_PMSM --n_train 240 --seed 1 --channels all
+--model xcm --motor Motor_3_7500W_PMSM --n_train 240 --seed 2 --channels all
+--model xcm --motor Motor_4_2200W_PMSM --n_train 240 --seed 2025 --channels all
+--model xcm --motor Motor_4_2200W_PMSM --n_train 240 --seed 1 --channels all
+--model xcm --motor Motor_4_2200W_PMSM --n_train 240 --seed 2 --channels all
+--model xcm --motor Motor_5_2200W_PMSM --n_train 240 --seed 2025 --channels all
+--model xcm --motor Motor_5_2200W_PMSM --n_train 240 --seed 1 --channels all
+--model xcm --motor Motor_5_2200W_PMSM --n_train 240 --seed 2 --channels all
+--model xcm --motor Motor_6_2200W_PMSM --n_train 240 --seed 2025 --channels all
+--model xcm --motor Motor_6_2200W_PMSM --n_train 240 --seed 1 --channels all
+--model xcm --motor Motor_6_2200W_PMSM --n_train 240 --seed 2 --channels all
+--model xcm --motor Motor_7_7500W_IM --n_train 240 --seed 2025 --channels all
+--model xcm --motor Motor_7_7500W_IM --n_train 240 --seed 1 --channels all
+--model xcm --motor Motor_7_7500W_IM --n_train 240 --seed 2 --channels all
+--model tssequencer --motor Motor_1_370W_IM --n_train 240 --seed 2025 --channels all
+--model tssequencer --motor Motor_1_370W_IM --n_train 240 --seed 1 --channels all
+--model tssequencer --motor Motor_1_370W_IM --n_train 240 --seed 2 --channels all
+--model tssequencer --motor Motor_2_370W_PMSM --n_train 240 --seed 2025 --channels all
+--model tssequencer --motor Motor_2_370W_PMSM --n_train 240 --seed 1 --channels all
+--model tssequencer --motor Motor_2_370W_PMSM --n_train 240 --seed 2 --channels all
+--model tssequencer --motor Motor_3_7500W_PMSM --n_train 240 --seed 2025 --channels all
+--model tssequencer --motor Motor_3_7500W_PMSM --n_train 240 --seed 1 --channels all
+--model tssequencer --motor Motor_3_7500W_PMSM --n_train 240 --seed 2 --channels all
+--model tssequencer --motor Motor_4_2200W_PMSM --n_train 240 --seed 2025 --channels all
+--model tssequencer --motor Motor_4_2200W_PMSM --n_train 240 --seed 1 --channels all
+--model tssequencer --motor Motor_4_2200W_PMSM --n_train 240 --seed 2 --channels all
+--model tssequencer --motor Motor_5_2200W_PMSM --n_train 240 --seed 2025 --channels all
+--model tssequencer --motor Motor_5_2200W_PMSM --n_train 240 --seed 1 --channels all
+--model tssequencer --motor Motor_5_2200W_PMSM --n_train 240 --seed 2 --channels all
+--model tssequencer --motor Motor_6_2200W_PMSM --n_train 240 --seed 2025 --channels all
+--model tssequencer --motor Motor_6_2200W_PMSM --n_train 240 --seed 1 --channels all
+--model tssequencer --motor Motor_6_2200W_PMSM --n_train 240 --seed 2 --channels all
+--model tssequencer --motor Motor_7_7500W_IM --n_train 240 --seed 2025 --channels all
+--model tssequencer --motor Motor_7_7500W_IM --n_train 240 --seed 1 --channels all
+--model tssequencer --motor Motor_7_7500W_IM --n_train 240 --seed 2 --channels all
+--model minirocket --motor Motor_1_370W_IM --n_train 960 --seed 2025 --channels all
+--model minirocket --motor Motor_1_370W_IM --n_train 960 --seed 1 --channels all
+--model minirocket --motor Motor_1_370W_IM --n_train 960 --seed 2 --channels all
+--model minirocket --motor Motor_2_370W_PMSM --n_train 960 --seed 2025 --channels all
+--model minirocket --motor Motor_2_370W_PMSM --n_train 960 --seed 1 --channels all
+--model minirocket --motor Motor_2_370W_PMSM --n_train 960 --seed 2 --channels all
+--model minirocket --motor Motor_3_7500W_PMSM --n_train 960 --seed 2025 --channels all
+--model minirocket --motor Motor_3_7500W_PMSM --n_train 960 --seed 1 --channels all
+--model minirocket --motor Motor_3_7500W_PMSM --n_train 960 --seed 2 --channels all
+--model minirocket --motor Motor_4_2200W_PMSM --n_train 960 --seed 2025 --channels all
+--model minirocket --motor Motor_4_2200W_PMSM --n_train 960 --seed 1 --channels all
+--model minirocket --motor Motor_4_2200W_PMSM --n_train 960 --seed 2 --channels all
+--model minirocket --motor Motor_5_2200W_PMSM --n_train 960 --seed 2025 --channels all
+--model minirocket --motor Motor_5_2200W_PMSM --n_train 960 --seed 1 --channels all
+--model minirocket --motor Motor_5_2200W_PMSM --n_train 960 --seed 2 --channels all
+--model minirocket --motor Motor_6_2200W_PMSM --n_train 960 --seed 2025 --channels all
+--model minirocket --motor Motor_6_2200W_PMSM --n_train 960 --seed 1 --channels all
+--model minirocket --motor Motor_6_2200W_PMSM --n_train 960 --seed 2 --channels all
+--model minirocket --motor Motor_7_7500W_IM --n_train 960 --seed 2025 --channels all
+--model minirocket --motor Motor_7_7500W_IM --n_train 960 --seed 1 --channels all
+--model minirocket --motor Motor_7_7500W_IM --n_train 960 --seed 2 --channels all
+--model tsperceiver --motor Motor_1_370W_IM --n_train 960 --seed 2025 --channels all
+--model tsperceiver --motor Motor_1_370W_IM --n_train 960 --seed 1 --channels all
+--model tsperceiver --motor Motor_1_370W_IM --n_train 960 --seed 2 --channels all
+--model tsperceiver --motor Motor_2_370W_PMSM --n_train 960 --seed 2025 --channels all
+--model tsperceiver --motor Motor_2_370W_PMSM --n_train 960 --seed 1 --channels all
+--model tsperceiver --motor Motor_2_370W_PMSM --n_train 960 --seed 2 --channels all
+--model tsperceiver --motor Motor_3_7500W_PMSM --n_train 960 --seed 2025 --channels all
+--model tsperceiver --motor Motor_3_7500W_PMSM --n_train 960 --seed 1 --channels all
+--model tsperceiver --motor Motor_3_7500W_PMSM --n_train 960 --seed 2 --channels all
+--model tsperceiver --motor Motor_4_2200W_PMSM --n_train 960 --seed 2025 --channels all
+--model tsperceiver --motor Motor_4_2200W_PMSM --n_train 960 --seed 1 --channels all
+--model tsperceiver --motor Motor_4_2200W_PMSM --n_train 960 --seed 2 --channels all
+--model tsperceiver --motor Motor_5_2200W_PMSM --n_train 960 --seed 2025 --channels all
+--model tsperceiver --motor Motor_5_2200W_PMSM --n_train 960 --seed 1 --channels all
+--model tsperceiver --motor Motor_5_2200W_PMSM --n_train 960 --seed 2 --channels all
+--model tsperceiver --motor Motor_6_2200W_PMSM --n_train 960 --seed 2025 --channels all
+--model tsperceiver --motor Motor_6_2200W_PMSM --n_train 960 --seed 1 --channels all
+--model tsperceiver --motor Motor_6_2200W_PMSM --n_train 960 --seed 2 --channels all
+--model tsperceiver --motor Motor_7_7500W_IM --n_train 960 --seed 2025 --channels all
+--model tsperceiver --motor Motor_7_7500W_IM --n_train 960 --seed 1 --channels all
+--model tsperceiver --motor Motor_7_7500W_IM --n_train 960 --seed 2 --channels all
+--model xcm --motor Motor_1_370W_IM --n_train 960 --seed 2025 --channels all
+--model xcm --motor Motor_1_370W_IM --n_train 960 --seed 1 --channels all
+--model xcm --motor Motor_1_370W_IM --n_train 960 --seed 2 --channels all
+--model xcm --motor Motor_2_370W_PMSM --n_train 960 --seed 2025 --channels all
+--model xcm --motor Motor_2_370W_PMSM --n_train 960 --seed 1 --channels all
+--model xcm --motor Motor_2_370W_PMSM --n_train 960 --seed 2 --channels all
+--model xcm --motor Motor_3_7500W_PMSM --n_train 960 --seed 2025 --channels all
+--model xcm --motor Motor_3_7500W_PMSM --n_train 960 --seed 1 --channels all
+--model xcm --motor Motor_3_7500W_PMSM --n_train 960 --seed 2 --channels all
+--model xcm --motor Motor_4_2200W_PMSM --n_train 960 --seed 2025 --channels all
+--model xcm --motor Motor_4_2200W_PMSM --n_train 960 --seed 1 --channels all
+--model xcm --motor Motor_4_2200W_PMSM --n_train 960 --seed 2 --channels all
+--model xcm --motor Motor_5_2200W_PMSM --n_train 960 --seed 2025 --channels all
+--model xcm --motor Motor_5_2200W_PMSM --n_train 960 --seed 1 --channels all
+--model xcm --motor Motor_5_2200W_PMSM --n_train 960 --seed 2 --channels all
+--model xcm --motor Motor_6_2200W_PMSM --n_train 960 --seed 2025 --channels all
+--model xcm --motor Motor_6_2200W_PMSM --n_train 960 --seed 1 --channels all
+--model xcm --motor Motor_6_2200W_PMSM --n_train 960 --seed 2 --channels all
+--model xcm --motor Motor_7_7500W_IM --n_train 960 --seed 2025 --channels all
+--model xcm --motor Motor_7_7500W_IM --n_train 960 --seed 1 --channels all
+--model xcm --motor Motor_7_7500W_IM --n_train 960 --seed 2 --channels all
+--model tssequencer --motor Motor_1_370W_IM --n_train 960 --seed 2025 --channels all
+--model tssequencer --motor Motor_1_370W_IM --n_train 960 --seed 1 --channels all
+--model tssequencer --motor Motor_1_370W_IM --n_train 960 --seed 2 --channels all
+--model tssequencer --motor Motor_2_370W_PMSM --n_train 960 --seed 2025 --channels all
+--model tssequencer --motor Motor_2_370W_PMSM --n_train 960 --seed 1 --channels all
+--model tssequencer --motor Motor_2_370W_PMSM --n_train 960 --seed 2 --channels all
+--model tssequencer --motor Motor_3_7500W_PMSM --n_train 960 --seed 2025 --channels all
+--model tssequencer --motor Motor_3_7500W_PMSM --n_train 960 --seed 1 --channels all
+--model tssequencer --motor Motor_3_7500W_PMSM --n_train 960 --seed 2 --channels all
+--model tssequencer --motor Motor_4_2200W_PMSM --n_train 960 --seed 2025 --channels all
+--model tssequencer --motor Motor_4_2200W_PMSM --n_train 960 --seed 1 --channels all
+--model tssequencer --motor Motor_4_2200W_PMSM --n_train 960 --seed 2 --channels all
+--model tssequencer --motor Motor_5_2200W_PMSM --n_train 960 --seed 2025 --channels all
+--model tssequencer --motor Motor_5_2200W_PMSM --n_train 960 --seed 1 --channels all
+--model tssequencer --motor Motor_5_2200W_PMSM --n_train 960 --seed 2 --channels all
+--model tssequencer --motor Motor_6_2200W_PMSM --n_train 960 --seed 2025 --channels all
+--model tssequencer --motor Motor_6_2200W_PMSM --n_train 960 --seed 1 --channels all
+--model tssequencer --motor Motor_6_2200W_PMSM --n_train 960 --seed 2 --channels all
+--model tssequencer --motor Motor_7_7500W_IM --n_train 960 --seed 2025 --channels all
+--model tssequencer --motor Motor_7_7500W_IM --n_train 960 --seed 1 --channels all
+--model tssequencer --motor Motor_7_7500W_IM --n_train 960 --seed 2 --channels all
+--model mantis --motor Motor_1_370W_IM --n_train 480 --seed 2025 --channels all --mantis_bs 64
+--model mantis --motor Motor_1_370W_IM --n_train 480 --seed 1 --channels all --mantis_bs 64
+--model mantis --motor Motor_1_370W_IM --n_train 480 --seed 2 --channels all --mantis_bs 64
+--model mantis --motor Motor_2_370W_PMSM --n_train 480 --seed 2025 --channels all --mantis_bs 64
+--model mantis --motor Motor_2_370W_PMSM --n_train 480 --seed 1 --channels all --mantis_bs 64
+--model mantis --motor Motor_2_370W_PMSM --n_train 480 --seed 2 --channels all --mantis_bs 64
+--model mantis --motor Motor_3_7500W_PMSM --n_train 480 --seed 2025 --channels all --mantis_bs 64
+--model mantis --motor Motor_3_7500W_PMSM --n_train 480 --seed 1 --channels all --mantis_bs 64
+--model mantis --motor Motor_3_7500W_PMSM --n_train 480 --seed 2 --channels all --mantis_bs 64
+--model mantis --motor Motor_4_2200W_PMSM --n_train 480 --seed 2025 --channels all --mantis_bs 64
+--model mantis --motor Motor_4_2200W_PMSM --n_train 480 --seed 1 --channels all --mantis_bs 64
+--model mantis --motor Motor_4_2200W_PMSM --n_train 480 --seed 2 --channels all --mantis_bs 64
+--model mantis --motor Motor_5_2200W_PMSM --n_train 480 --seed 2025 --channels all --mantis_bs 64
+--model mantis --motor Motor_5_2200W_PMSM --n_train 480 --seed 1 --channels all --mantis_bs 64
+--model mantis --motor Motor_5_2200W_PMSM --n_train 480 --seed 2 --channels all --mantis_bs 64
+--model mantis --motor Motor_6_2200W_PMSM --n_train 480 --seed 2025 --channels all --mantis_bs 64
+--model mantis --motor Motor_6_2200W_PMSM --n_train 480 --seed 1 --channels all --mantis_bs 64
+--model mantis --motor Motor_6_2200W_PMSM --n_train 480 --seed 2 --channels all --mantis_bs 64
+--model mantis --motor Motor_7_7500W_IM --n_train 480 --seed 2025 --channels all --mantis_bs 64
+--model mantis --motor Motor_7_7500W_IM --n_train 480 --seed 1 --channels all --mantis_bs 64
+--model mantis --motor Motor_7_7500W_IM --n_train 480 --seed 2 --channels all --mantis_bs 64
+--model mantis --motor Renomeado --n_train 480 --seed 2025 --channels all --mantis_bs 64
+--model mantis --motor Renomeado --n_train 480 --seed 1 --channels all --mantis_bs 64
+--model mantis --motor Renomeado --n_train 480 --seed 2 --channels all --mantis_bs 64
+--model mantis --motor Motor_1_370W_IM --n_train 120 --seed 2025 --channels all --mantis_bs 64
+--model mantis --motor Motor_1_370W_IM --n_train 120 --seed 1 --channels all --mantis_bs 64
+--model mantis --motor Motor_1_370W_IM --n_train 120 --seed 2 --channels all --mantis_bs 64
+--model mantis --motor Motor_2_370W_PMSM --n_train 120 --seed 2025 --channels all --mantis_bs 64
+--model mantis --motor Motor_2_370W_PMSM --n_train 120 --seed 1 --channels all --mantis_bs 64
+--model mantis --motor Motor_2_370W_PMSM --n_train 120 --seed 2 --channels all --mantis_bs 64
+--model mantis --motor Motor_3_7500W_PMSM --n_train 120 --seed 2025 --channels all --mantis_bs 64
+--model mantis --motor Motor_3_7500W_PMSM --n_train 120 --seed 1 --channels all --mantis_bs 64
+--model mantis --motor Motor_3_7500W_PMSM --n_train 120 --seed 2 --channels all --mantis_bs 64
+--model mantis --motor Motor_4_2200W_PMSM --n_train 120 --seed 2025 --channels all --mantis_bs 64
+--model mantis --motor Motor_4_2200W_PMSM --n_train 120 --seed 1 --channels all --mantis_bs 64
+--model mantis --motor Motor_4_2200W_PMSM --n_train 120 --seed 2 --channels all --mantis_bs 64
+--model mantis --motor Motor_5_2200W_PMSM --n_train 120 --seed 2025 --channels all --mantis_bs 64
+--model mantis --motor Motor_5_2200W_PMSM --n_train 120 --seed 1 --channels all --mantis_bs 64
+--model mantis --motor Motor_5_2200W_PMSM --n_train 120 --seed 2 --channels all --mantis_bs 64
+--model mantis --motor Motor_6_2200W_PMSM --n_train 120 --seed 2025 --channels all --mantis_bs 64
+--model mantis --motor Motor_6_2200W_PMSM --n_train 120 --seed 1 --channels all --mantis_bs 64
+--model mantis --motor Motor_6_2200W_PMSM --n_train 120 --seed 2 --channels all --mantis_bs 64
+--model mantis --motor Motor_7_7500W_IM --n_train 120 --seed 2025 --channels all --mantis_bs 64
+--model mantis --motor Motor_7_7500W_IM --n_train 120 --seed 1 --channels all --mantis_bs 64
+--model mantis --motor Motor_7_7500W_IM --n_train 120 --seed 2 --channels all --mantis_bs 64
+--model mantis --motor Motor_1_370W_IM --n_train 240 --seed 2025 --channels all --mantis_bs 64
+--model mantis --motor Motor_1_370W_IM --n_train 240 --seed 1 --channels all --mantis_bs 64
+--model mantis --motor Motor_1_370W_IM --n_train 240 --seed 2 --channels all --mantis_bs 64
+--model mantis --motor Motor_2_370W_PMSM --n_train 240 --seed 2025 --channels all --mantis_bs 64
+--model mantis --motor Motor_2_370W_PMSM --n_train 240 --seed 1 --channels all --mantis_bs 64
+--model mantis --motor Motor_2_370W_PMSM --n_train 240 --seed 2 --channels all --mantis_bs 64
+--model mantis --motor Motor_3_7500W_PMSM --n_train 240 --seed 2025 --channels all --mantis_bs 64
+--model mantis --motor Motor_3_7500W_PMSM --n_train 240 --seed 1 --channels all --mantis_bs 64
+--model mantis --motor Motor_3_7500W_PMSM --n_train 240 --seed 2 --channels all --mantis_bs 64
+--model mantis --motor Motor_4_2200W_PMSM --n_train 240 --seed 2025 --channels all --mantis_bs 64
+--model mantis --motor Motor_4_2200W_PMSM --n_train 240 --seed 1 --channels all --mantis_bs 64
+--model mantis --motor Motor_4_2200W_PMSM --n_train 240 --seed 2 --channels all --mantis_bs 64
+--model mantis --motor Motor_5_2200W_PMSM --n_train 240 --seed 2025 --channels all --mantis_bs 64
+--model mantis --motor Motor_5_2200W_PMSM --n_train 240 --seed 1 --channels all --mantis_bs 64
+--model mantis --motor Motor_5_2200W_PMSM --n_train 240 --seed 2 --channels all --mantis_bs 64
+--model mantis --motor Motor_6_2200W_PMSM --n_train 240 --seed 2025 --channels all --mantis_bs 64
+--model mantis --motor Motor_6_2200W_PMSM --n_train 240 --seed 1 --channels all --mantis_bs 64
+--model mantis --motor Motor_6_2200W_PMSM --n_train 240 --seed 2 --channels all --mantis_bs 64
+--model mantis --motor Motor_7_7500W_IM --n_train 240 --seed 2025 --channels all --mantis_bs 64
+--model mantis --motor Motor_7_7500W_IM --n_train 240 --seed 1 --channels all --mantis_bs 64
+--model mantis --motor Motor_7_7500W_IM --n_train 240 --seed 2 --channels all --mantis_bs 64
+--model mantis --motor Motor_1_370W_IM --n_train 960 --seed 2025 --channels all --mantis_bs 64
+--model mantis --motor Motor_1_370W_IM --n_train 960 --seed 1 --channels all --mantis_bs 64
+--model mantis --motor Motor_1_370W_IM --n_train 960 --seed 2 --channels all --mantis_bs 64
+--model mantis --motor Motor_2_370W_PMSM --n_train 960 --seed 2025 --channels all --mantis_bs 64
+--model mantis --motor Motor_2_370W_PMSM --n_train 960 --seed 1 --channels all --mantis_bs 64
+--model mantis --motor Motor_2_370W_PMSM --n_train 960 --seed 2 --channels all --mantis_bs 64
+--model mantis --motor Motor_3_7500W_PMSM --n_train 960 --seed 2025 --channels all --mantis_bs 64
+--model mantis --motor Motor_3_7500W_PMSM --n_train 960 --seed 1 --channels all --mantis_bs 64
+--model mantis --motor Motor_3_7500W_PMSM --n_train 960 --seed 2 --channels all --mantis_bs 64
+--model mantis --motor Motor_4_2200W_PMSM --n_train 960 --seed 2025 --channels all --mantis_bs 64
+--model mantis --motor Motor_4_2200W_PMSM --n_train 960 --seed 1 --channels all --mantis_bs 64
+--model mantis --motor Motor_4_2200W_PMSM --n_train 960 --seed 2 --channels all --mantis_bs 64
+--model mantis --motor Motor_5_2200W_PMSM --n_train 960 --seed 2025 --channels all --mantis_bs 64
+--model mantis --motor Motor_5_2200W_PMSM --n_train 960 --seed 1 --channels all --mantis_bs 64
+--model mantis --motor Motor_5_2200W_PMSM --n_train 960 --seed 2 --channels all --mantis_bs 64
+--model mantis --motor Motor_6_2200W_PMSM --n_train 960 --seed 2025 --channels all --mantis_bs 64
+--model mantis --motor Motor_6_2200W_PMSM --n_train 960 --seed 1 --channels all --mantis_bs 64
+--model mantis --motor Motor_6_2200W_PMSM --n_train 960 --seed 2 --channels all --mantis_bs 64
+--model mantis --motor Motor_7_7500W_IM --n_train 960 --seed 2025 --channels all --mantis_bs 64
+--model mantis --motor Motor_7_7500W_IM --n_train 960 --seed 1 --channels all --mantis_bs 64
+--model mantis --motor Motor_7_7500W_IM --n_train 960 --seed 2 --channels all --mantis_bs 64
+--model mantis --motor Renomeado --n_train 960 --seed 2025 --channels all --mantis_bs 64
+--model mantis --motor Renomeado --n_train 960 --seed 1 --channels all --mantis_bs 64
+--model mantis --motor Renomeado --n_train 960 --seed 2 --channels all --mantis_bs 64
